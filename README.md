@@ -97,7 +97,7 @@ When the primary supply returns:
 
 ### Baseline Circuit
 
-![Baseline](Baseline_ORing_Simulation.png)
+![Baseline](Baseline_ORing_Simulation.jpeg)
 
 ---
 
