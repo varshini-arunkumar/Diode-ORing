@@ -36,7 +36,7 @@ Unlike a conventional silicon diode ORing circuit, this implementation offers:
 
 ## Circuit
 
-![Circuit](Images/Upgraded_ORing_Circuit.png)
+![Circuit](Upgraded_ORing_Circuit.png)
 
 ---
 
@@ -97,13 +97,10 @@ When the primary supply returns:
 
 ### Baseline Circuit
 
-![Baseline](Images/Baseline_ORing_Simulation.png)
+![Baseline](Baseline_ORing_Simulation.png)
 
 ---
 
-### Improved Circuit
-
-![Improved](Images/Upgraded_ORing_Simulation.png)
 
 The transient simulation demonstrates:
 
@@ -141,7 +138,7 @@ This project was successfully exhibited at the **Engineers' Day 2026 Project Exh
 
 Certificate:
 
-![Certificate](Images/Engineers_Day_2026_Certificate.png)
+![Certificate](Engineers_Day_2026_Certificate.png)
 
 ---
 
